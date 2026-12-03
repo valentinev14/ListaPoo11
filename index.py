@@ -83,9 +83,7 @@ class IndexUI:
 
     @staticmethod
     def main():
-        # garante que o usuário admin existe
         Service.cliente_criar_admin()
-        # monta o sidebar conforme o usuário logado
         IndexUI.sidebar()
 
 IndexUI.main()
